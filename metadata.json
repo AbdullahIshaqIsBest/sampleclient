@@ -1,0 +1,6 @@
+{
+  "name": "Quatre Bistro",
+  "description": "A premium restaurant website featuring custom menu systems, WooCommerce ordering, and table reservations, powered by a headless WordPress REST API simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
